@@ -1,0 +1,22 @@
+{
+    "0": {
+        "name": "CGC Wellness Center",
+        "description": "General wellness resources and self-care workshops.",
+        "contact": "wellness@cgc.edu | (555) 123-4567"
+    },
+    "1": {
+        "name": "CGC Counseling Services",
+        "description": "Professional counseling services for students experiencing mild to moderate anxiety.",
+        "contact": "counseling@cgc.edu | (555) 123-4568 | Walk-ins welcome"
+    },
+    "2": {
+        "name": "CGC Crisis Support Team",
+        "description": "24/7 support for students in high distress. Immediate assistance available.",
+        "contact": "crisis@cgc.edu | (555) 123-9999 | Available 24/7"
+    },
+    "3": {
+        "name": "Emergency Services",
+        "description": "Immediate assistance for life-threatening situations.",
+        "contact": "911 or your local emergency number"
+    }
+}
